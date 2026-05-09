@@ -1,0 +1,6 @@
+chain,residue,Position,Original,Optimal,pKa,HID Energy (H),HIE Energy (H),ΔE (kcal/mol),Note,Status
+A,809,A:809,HIS,HID,5.29,-404.572838,-404.565167,4.81,QM calculated,Changed
+A,843,A:843,HIS,HIE,6.18,-414.166515,-414.188238,13.63,QM calculated,Changed
+A,858,A:858,HIS,HIE,5.7,-350.675659,-350.681582,3.72,QM calculated,Changed
+A,878,A:878,HIS,HIE,5.89,-249.070767,-249.070788,0.01,QM calculated,Changed
+A,901,A:901,HIS,HID,4.22,-412.220876,-412.206131,9.25,QM calculated,Changed
